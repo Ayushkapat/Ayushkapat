@@ -1,4 +1,4 @@
-
+<img width="1584" height="396" alt="AWS Community Builder" src="https://github.com/Ayushkapat/Ayushkapat/blob/main/Ayush%20Kapat%20Developer%20Profile%20Banner.png" />
 
 # Hi, I'm Ayush Kapat 👋
 
