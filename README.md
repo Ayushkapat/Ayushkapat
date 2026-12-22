@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Ayush Kapat 👋
 
-<!--
-**Ayushkapat/Ayushkapat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Developer | AI Application Development | App Development
 
-Here are some ideas to get you started:
+I'm a B.Tech Computer Science and Engineering student at Netaji Subhas University, Jamshedpur.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical digital solutions, exploring modern technologies, and developing applications that solve real-world problems.
+
+- 🎓 B.Tech CSE,&#x20;
+- 💻 Interested in Full-Stack Development, AI and App Development
+- 🚀 Building projects and improving my development skills
+- 🌱 Exploring AI integration and modern application development
+- 🤝 Interested in collaborating on meaningful projects and open-source contributions
+
+### 🛠️ Tech Stack
+
+**Languages:**
+C, C++, Python, Java, JavaScript
+
+**Frontend:**
+HTML, CSS, React.js
+
+**Backend:**
+Node.js, Express.js
+
+**Databases:**
+MySQL, SQL, MongoDB
+
+**App Development:**
+Flutter / React Native
+
+**Tools & Technologies:**
+Git, GitHub, AI API Integration
+
+### 🌐 Connect With Me
+
+- LinkedIn: [Ayush Kapat](https://www.linkedin.com/in/ayushkapat/)
+- GitHub: [@ayushkapat](https://github.com/ayushkapat)
+
+📍 Jamshedpur, Jharkhand, India
+
+---
+
+*Always learning, building and improving.*
