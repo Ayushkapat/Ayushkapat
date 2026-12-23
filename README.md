@@ -4,7 +4,7 @@
 
 ### Full-Stack Developer | AI Application Development | App Development
 
-I'm a B.Tech Computer Science and Engineering student at Netaji Subhas University, Jamshedpur.
+I'm a B.Tech Computer Science and Engineering student at Netaji Subhas University.
 
 I enjoy building practical digital solutions, exploring modern technologies, and developing applications that solve real-world problems.
 
