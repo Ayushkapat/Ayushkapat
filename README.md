@@ -12,7 +12,7 @@ I enjoy building practical digital solutions, exploring modern technologies, and
 - 💻 Interested in Full-Stack Development, AI and App Development
 - 🚀 Building projects and improving my development skills
 - 🌱 Exploring AI integration and modern application development
-- 🤝 Interested in collaborating on meaningful projects and open-source contributions
+- 🤝 Interested in Actively  collaborating on meaningful projects, open-source contributions and Hackathons
 
 ### Email Me 👉 ✉️ **ayushbusiness949@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
